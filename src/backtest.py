@@ -1,7 +1,7 @@
 import numpy as np
 import pandas as pd
 
-def backtest(returns, weights, risk_free_rate=0.04, rebalance='monthly'):
+def backtest(returns, weights, risk_free_rate=0.0375, rebalance='monthly'):
     tickers = returns.columns
     weights = pd.Series(weights, index=tickers)
 

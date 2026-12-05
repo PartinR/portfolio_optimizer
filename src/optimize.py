@@ -1,7 +1,7 @@
 import numpy as np
 from scipy.optimize import minimize
 
-def max_sharpe(expected_returns, cov_matrix, risk_free_rate=0.04):
+def max_sharpe(expected_returns, cov_matrix, risk_free_rate=0.0375):
     n = len(expected_returns)
     initial_weights = np.ones(n) / n
 
